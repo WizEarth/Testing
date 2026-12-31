@@ -2,3 +2,7 @@ node_modules/
 *.mp4
 *.part
 ph-*.jsonl
+search-results.json
+xnxx-*.json
+[0-9]*.json
+ph*.json
